@@ -18,6 +18,7 @@
       "fonts.nix"
       "gaming.nix"
       "niri.nix"
+      "numworks.nix"
       "plasma.nix"
     ];
 
