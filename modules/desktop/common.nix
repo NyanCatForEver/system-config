@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  boot.loader.systemd-boot.consoleMode = "max";
+
   boot.plymouth.enable = true;
   boot.consoleLogLevel = 3;
   boot.kernelParams = [
