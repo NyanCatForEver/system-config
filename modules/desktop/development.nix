@@ -1,9 +1,35 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   programs.java.enable = true;
-  programs.ghidra.enable = true;
   programs.renderdoc.enable = true;
+
+  programs.ghidra =
+    let
+      jvmArgs = [
+        "-Dsun.java2d.uiScale=2"
+        "-Dflatlaf.uiScale=0.75"
+        "-Dflatlaf.uiScale.allowScaleDown=true"
+      ];
+    in
+    {
+      enable = true;
+      package = pkgs.symlinkJoin {
+        name = "ghidra-wrapped";
+        paths = [ pkgs.ghidra ];
+
+        nativeBuildInputs = [ pkgs.makeWrapper ];
+
+        postBuild = ''
+          wrapProgram $out/lib/ghidra/ghidraRun \
+            --set _JAVA_OPTIONS ${lib.escapeShellArg (lib.concatStringsSep " " jvmArgs)}
+          wrapProgram $out/lib/ghidra/support/pyghidraRun \
+            --set _JAVA_OPTIONS ${lib.escapeShellArg (lib.concatStringsSep " " jvmArgs)}
+        '';
+
+        passthru = pkgs.niri.passthru;
+      };
+    };
 
   environment.systemPackages = with pkgs; [
     ripgrep
