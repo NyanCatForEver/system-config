@@ -28,6 +28,11 @@ let
       fi
     '';
   };
+
+  environment = {
+    QT_QPA_PLATFORMTHEME = "qt5ct";
+    _JAVA_AWT_WM_NONREPARENTING = "1";
+  };
 in
 {
   programs.niri = {
@@ -41,12 +46,19 @@ in
 
       postBuild = ''
         wrapProgram $out/bin/niri-session \
-          --set QT_QPA_PLATFORMTHEME qt5ct \
-          --set _JAVA_AWT_WM_NONREPARENTING 1
+          ${lib.concatMapAttrsStringSep " " (name: value: "--set ${lib.escapeShellArg name} ${lib.escapeShellArg value}") environment}
       '';
 
       passthru = pkgs.niri.passthru;
     };
+  };
+
+  systemd.user.services.niri-unset-env = {
+    after = [ "niri-shutdown.target" ];
+    wantedBy = [ "niri-shutdown.target" ];
+    script = ''
+      systemctl --user unset-environment ${lib.concatStringsSep " " (map lib.escapeShellArg (builtins.attrNames environment))}
+    '';
   };
 
   xdg.portal.config.niri = lib.mkForce {
