@@ -14,19 +14,19 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/a11830cb-7434-4a3b-b3da-38519bb440ad";
+    { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
       fsType = "btrfs";
-      options = [ "subvol=root" ];
+      options = [ "subvol=nix-root" ];
     };
 
   fileSystems."/home" =
-    { device = "/dev/disk/by-uuid/a11830cb-7434-4a3b-b3da-38519bb440ad";
+    { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
       fsType = "btrfs";
-      options = [ "subvol=home" ];
+      options = [ "subvol=nix-home" ];
     };
 
   fileSystems."/nix" =
-    { device = "/dev/disk/by-uuid/a11830cb-7434-4a3b-b3da-38519bb440ad";
+    { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
       fsType = "btrfs";
       options = [ "subvol=nix" ];
     };
