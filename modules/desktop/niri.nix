@@ -59,7 +59,10 @@ in
     systemd.target = "niri.service";
   };
 
-  systemd.user.services.wl-clip-persist.wantedBy = [ "niri.service" ];
+  systemd.user.services.niri.wants = [
+    "vicinae.service"
+    "wl-clip-persist.service"
+  ];
 
   environment.systemPackages =
     with pkgs;
