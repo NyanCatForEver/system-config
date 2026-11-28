@@ -55,7 +55,9 @@
     ];
   };
 
+  boot.plymouth.theme = "details";
   boot.plymouth.extraConfig = ''
+    [Daemon]
     UseSimpledrm=1
     DeviceScale=2
   '';
