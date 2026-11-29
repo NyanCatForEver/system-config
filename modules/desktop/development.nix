@@ -35,13 +35,11 @@
       };
     };
 
-  programs.fish.shellFunctions = {
-    idea.body = ''
-      intellij-idea $argv &> /dev/null & disown
-    '';
-  };
   environment.shellAliases = {
     zed = "zeditor";
+    idea = pkgs.writeShellScript "idea" ''
+      intellij-idea "$@" &> /dev/null & disown
+    '';
   };
 
   environment.systemPackages = with pkgs; [
