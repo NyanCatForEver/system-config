@@ -40,6 +40,9 @@
       intellij-idea $argv &> /dev/null & disown
     '';
   };
+  environment.shellAliases = {
+    zed = "zeditor";
+  };
 
   environment.systemPackages = with pkgs; [
     ripgrep
