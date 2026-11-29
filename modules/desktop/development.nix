@@ -1,6 +1,7 @@
 { pkgs, lib, ... }:
 
 {
+  programs.direnv.enable = true;
   programs.java = {
     enable = true;
     package = pkgs.jdk25;
