@@ -66,6 +66,10 @@
     ${pkgs.vicinae}/bin/vicinae cmd launch core:refresh-apps
   '';
 
+  systemd.user.targets.graphical-session.wants = [
+    "vicinae.service"
+  ];
+
   environment.systemPackages = with pkgs; [
     ghostty
     kitty # kitten

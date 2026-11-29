@@ -74,7 +74,6 @@ in
   };
 
   systemd.user.services.niri.wants = [
-    "vicinae.service"
     "wl-clip-persist.service"
   ];
 
