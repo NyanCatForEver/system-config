@@ -1,7 +1,10 @@
 { pkgs, lib, ... }:
 
 {
-  programs.java.enable = true;
+  programs.java = {
+    enable = true;
+    package = pkgs.jdk25;
+  };
   programs.renderdoc.enable = true;
 
   programs.ghidra =
