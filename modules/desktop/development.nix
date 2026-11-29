@@ -35,6 +35,12 @@
       };
     };
 
+  programs.fish.shellFunctions = {
+    idea.body = ''
+      intellij-idea $argv &> /dev/null & disown
+    '';
+  };
+
   environment.systemPackages = with pkgs; [
     ripgrep
     fd
