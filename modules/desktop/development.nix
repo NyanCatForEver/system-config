@@ -74,6 +74,7 @@
     pnpm
     deno
 
+    xxd
     okteta
     imhex
     cutter
