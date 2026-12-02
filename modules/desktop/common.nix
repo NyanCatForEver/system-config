@@ -84,6 +84,7 @@
     pavucontrol
     mission-center
     gnome-font-viewer
+    apostrophe
 
     kdiskmark
 
