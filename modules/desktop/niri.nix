@@ -30,7 +30,7 @@ let
   };
 
   environment = {
-    QT_QPA_PLATFORMTHEME = "qt5ct";
+    QT_QPA_PLATFORMTHEME = "qt6ct";
     _JAVA_AWT_WM_NONREPARENTING = "1";
     XCURSOR_THEME = "breeze_cursors";
     XCURSOR_SIZE = "18";
