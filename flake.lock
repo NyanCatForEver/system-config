@@ -47,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796054677,
-        "narHash": "sha256-SRVGfYd3Se6QEEha93ksLsec7mRmhQxwLZxnTcrwUYE=",
+        "lastModified": 1796304847,
+        "narHash": "sha256-3QpIqM7x31/6oApWcbkggLuuSMJ02ocYjVa56rTazco=",
         "owner": "amaanq",
         "repo": "helium-flake",
-        "rev": "dbc323405ff318f78dbd2e7a009a89c490cbe3db",
+        "rev": "29b049bccaec988bc3b784b53dc338223ef796e1",
         "type": "github"
       },
       "original": {
@@ -67,31 +67,31 @@
         ]
       },
       "locked": {
-        "lastModified": 1793871918,
-        "narHash": "sha256-WFflka8QnGOQ5ZgaiUKd6uNVI5LQ5rB6AFeZb3Yp/is=",
+        "lastModified": 1795690376,
+        "narHash": "sha256-5Vq2Lwp6EngTvyIxzft7LJvwe759fzMC0mmhpu5vP3Y=",
         "owner": "strongtz",
         "repo": "i915-sriov-dkms",
-        "rev": "3fea06d13befa78e876048fa2da481d07e1f60c9",
+        "rev": "8818629b42156779a94a1ac5ce865e424b53bd25",
         "type": "github"
       },
       "original": {
         "owner": "strongtz",
-        "ref": "2026.11.05",
+        "ref": "2026.11.26",
         "repo": "i915-sriov-dkms",
         "type": "github"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796098639,
-        "narHash": "sha256-DsBQeSnGpnsa21R1qpsYawMA/PGbRDlV4y7VXYTH5xs=",
-        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
+        "lastModified": 1796288735,
+        "narHash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E=",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15522.8c5f4a7eea85/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst"
+        "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
       }
     },
     "nixpkgs-patcher": {

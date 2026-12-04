@@ -2,7 +2,7 @@
   inputs = {
     system-config-private.url = "git+https://github.com/NyanCatForEver/system-config-private.git";
 
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
 
     nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
@@ -22,7 +22,7 @@
     };
 
     i915-sriov-dkms = {
-      url = "github:strongtz/i915-sriov-dkms?ref=2026.11.05";
+      url = "github:strongtz/i915-sriov-dkms?ref=2026.11.26";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
