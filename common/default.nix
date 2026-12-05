@@ -57,6 +57,9 @@
         email = "graphical.target@gmail.com";
         signingkey = "${config.users.users.nyan.home}/.ssh/id_ed25519";
       };
+      gpg.format = "ssh";
+      commit.gpgsign = true;
+      tag.gpgsign = true;
     };
   };
   programs.htop.enable = true;
