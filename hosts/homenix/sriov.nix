@@ -7,7 +7,7 @@
 
     kernelModules = [ "vfio-pci" ];
     kernelParams = [ "intel_iommu=on" ];
-    extraModprobeConfig = "options xe max_vfs=7 force_probe=4690";
+    extraModprobeConfig = "options xe max_vfs=7 force_probe=4690 xelp_enable_ccs=1";
   };
 
   systemd.tmpfiles.rules = [ "w /sys/devices/pci0000:00/0000:00:02.0/sriov_numvfs - - - - 7" ];
