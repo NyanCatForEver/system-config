@@ -34,6 +34,8 @@ buildNpmPackage (finalAttrs: {
 
   meta = {
     description = "Command-line interface to your NumWorks calculator";
-    platforms = lib.platforms.unix;
+    homepage = "https://numworks.com/";
+    license = lib.licenses.unfree;
+    platforms = lib.platforms.linux;
   };
 })
