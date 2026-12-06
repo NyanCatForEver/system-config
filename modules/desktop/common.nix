@@ -59,6 +59,8 @@
   programs.localsend.enable = true;
   programs.kdeconnect.enable = true;
 
+  programs.moonlight-qt.enable = true;
+
   programs.gnome-disks.enable = true;
   programs.partition-manager.enable = true;
 
