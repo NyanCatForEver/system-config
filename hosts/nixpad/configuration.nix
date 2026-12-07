@@ -56,6 +56,14 @@
     ];
   };
 
+  zramSwap.enable = true;
+  swapDevices = [
+    {
+      device = "/swap/swapfile";
+      size = 12 * 1024;
+    }
+  ];
+
   hardware.graphics.extraPackages = with pkgs; [ intel-media-driver ];
   boot.kernelParams = [ "i915.enable_guc=3" ];
 
