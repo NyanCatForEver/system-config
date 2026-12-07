@@ -30,11 +30,6 @@
     enable = true;
     configurationLimit = 5;
     extraEntries = {
-      "fedora.conf" = ''
-        title Fedora
-        efi /EFI/fedora/shim.efi
-        sort-key y_fedora
-      '';
       "opencore.conf" = ''
         title OpenCore
         efi /EFI/OC/OpenCore.efi

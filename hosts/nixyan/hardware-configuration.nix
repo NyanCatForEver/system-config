@@ -16,13 +16,13 @@
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
       fsType = "btrfs";
-      options = [ "subvol=nix-root" ];
+      options = [ "subvol=root" ];
     };
 
   fileSystems."/home" =
     { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
       fsType = "btrfs";
-      options = [ "subvol=nix-home" ];
+      options = [ "subvol=home" ];
     };
 
   fileSystems."/nix" =
