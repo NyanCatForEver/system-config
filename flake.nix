@@ -72,6 +72,10 @@
           nixpkgsPatcher = { inherit inputs nixpkgs patches; };
         };
 
+      desktopPatches = pkgs: [
+        ./patches/update-epic-games-launcher.patch
+      ];
+
       systems = {
         homenix.modules = [
           inputs.agenix.nixosModules.default
@@ -80,16 +84,12 @@
         nixpad = {
           nixpkgs = inputs.nixpkgs-unstable;
           modules = [ inputs.agenix-unstable.nixosModules.default ];
-          patches = pkgs: [
-            ./patches/update-epic-games-launcher.patch
-          ];
+          patches = desktopPatches;
         };
         nixyan = {
           nixpkgs = inputs.nixpkgs-unstable;
           modules = [ inputs.agenix-unstable.nixosModules.default ];
-          patches = pkgs: [
-            ./patches/update-epic-games-launcher.patch
-          ];
+          patches = desktopPatches;
         };
       };
     in
