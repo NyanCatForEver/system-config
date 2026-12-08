@@ -47,6 +47,12 @@
       fsType = "ntfs";
     };
 
+  fileSystems."/swap" =
+    { device = "/dev/disk/by-uuid/bef219c8-423e-41f7-b56f-cd9cf8491003";
+      fsType = "btrfs";
+      options = [ "subvol=swap" ];
+    };
+
   swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";

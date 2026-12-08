@@ -50,6 +50,14 @@
     ];
   };
 
+  zramSwap.enable = true;
+  swapDevices = [
+    {
+      device = "/swap/swapfile";
+      size = 16 * 1024;
+    }
+  ];
+
   boot.plymouth.theme = "details";
   boot.plymouth.extraConfig = ''
     [Daemon]
