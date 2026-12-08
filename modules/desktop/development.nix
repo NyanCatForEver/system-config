@@ -83,5 +83,7 @@
     rizinPlugins.rz-ghidra
 
     apitrace
+
+    antigravity-cli
   ];
 }
