@@ -87,6 +87,7 @@
     mission-center
     gnome-font-viewer
     apostrophe
+    libreoffice-qt
 
     kdiskmark
 
