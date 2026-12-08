@@ -7,6 +7,8 @@
   programs.gamescope.enable = true;
 
   environment.systemPackages = with pkgs; [
+    epic-games-launcher
+
     mangohud
     prismlauncher
 

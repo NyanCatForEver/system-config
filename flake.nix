@@ -80,10 +80,16 @@
         nixpad = {
           nixpkgs = inputs.nixpkgs-unstable;
           modules = [ inputs.agenix-unstable.nixosModules.default ];
+          patches = pkgs: [
+            ./patches/update-epic-games-launcher.patch
+          ];
         };
         nixyan = {
           nixpkgs = inputs.nixpkgs-unstable;
           modules = [ inputs.agenix-unstable.nixosModules.default ];
+          patches = pkgs: [
+            ./patches/update-epic-games-launcher.patch
+          ];
         };
       };
     in
