@@ -1,18 +1,6 @@
 { pkgs, ... }:
 
 {
-  nixpkgs.overlays = [
-    (final: prev: {
-      android-mic = prev.android-mic.overrideAttrs (
-        final': prev': {
-          buildInputs = prev'.buildInputs ++ [
-            final.pkgs.aws-lc
-          ];
-        }
-      );
-    })
-  ];
-
   environment.systemPackages = with pkgs; [
     android-mic
   ];
