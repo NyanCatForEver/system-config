@@ -47,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796659217,
-        "narHash": "sha256-N7XkU95H/JrHk9S2lSTLhXFYAfSGQJrTyXiuZWdvm8M=",
+        "lastModified": 1796830873,
+        "narHash": "sha256-fonU3Wf/C0FskaMFWG8Q8gPTANEzv6ULoIVxlEQkLKg=",
         "owner": "amaanq",
         "repo": "helium-flake",
-        "rev": "c4f105d22c60281f85e7216cebaa02a5e87dd6d7",
+        "rev": "1cab9b68441242e32a29826f747f5e79c9b6bdf8",
         "type": "github"
       },
       "original": {
@@ -111,11 +111,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -136,11 +136,11 @@
     },
     "system-config-private": {
       "locked": {
-        "lastModified": 1795351363,
-        "narHash": "sha256-oaB72lzd61bhHFP5GMHjbWlDtWDApzhFDzZ4mVTQAqs=",
+        "lastModified": 1796836265,
+        "narHash": "sha256-Ua6ZKYdmlTblQFUYG0nJ5FJTZTdKSN9PNmx38XXlic8=",
         "ref": "refs/heads/main",
-        "rev": "df379a4156fb3b86e1518ece4ce956345154e4f0",
-        "revCount": 3,
+        "rev": "0233c4b6fc0e4c7324db6841465cc80abc8a1193",
+        "revCount": 4,
         "type": "git",
         "url": "https://github.com/NyanCatForEver/system-config-private.git"
       },
