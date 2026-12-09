@@ -1,6 +1,7 @@
 {
   inputs = {
     system-config-private.url = "git+https://github.com/NyanCatForEver/system-config-private.git";
+    #system-config-private.url = "path:/home/nyan/system-config-private";
 
     nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
@@ -73,7 +74,11 @@
         };
 
       desktopPatches = pkgs: [
-        ./patches/update-epic-games-launcher.patch
+        (pkgs.fetchurl {
+          name = "update-vicinae";
+          url = "https://github.com/NixOS/nixpkgs/pull/598612.diff";
+          hash = "sha256-pJcnVVTQVqb2CVOIKowkwqOXzCCt54lwPXmDXnWe7ZM=";
+        })
       ];
 
       systems = {
