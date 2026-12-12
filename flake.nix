@@ -74,11 +74,7 @@
         };
 
       desktopPatches = pkgs: [
-        (pkgs.fetchurl {
-          name = "update-vicinae";
-          url = "https://github.com/NixOS/nixpkgs/pull/598612.diff";
-          hash = "sha256-pJcnVVTQVqb2CVOIKowkwqOXzCCt54lwPXmDXnWe7ZM=";
-        })
+
       ];
 
       systems = {
