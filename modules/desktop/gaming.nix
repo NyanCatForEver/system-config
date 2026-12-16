@@ -14,4 +14,8 @@
 
     boxflat
   ];
+
+  services.udev.packages = with pkgs; [
+    boxflat
+  ];
 }
