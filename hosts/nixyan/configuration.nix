@@ -48,6 +48,8 @@
       "compress=zstd"
       "noatime"
     ];
+    "/srv/windows".noCheck = true;
+    "/srv/storage".noCheck = true;
   };
 
   zramSwap.enable = true;
