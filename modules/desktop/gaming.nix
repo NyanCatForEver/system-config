@@ -6,6 +6,11 @@
   programs.steam.enable = true;
   programs.gamescope.enable = true;
 
+  services.sunshine = {
+    capSysAdmin = true;
+    openFirewall = true;
+  };
+
   environment.systemPackages = with pkgs; [
     epic-games-launcher
 
