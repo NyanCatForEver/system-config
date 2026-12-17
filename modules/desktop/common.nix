@@ -109,17 +109,4 @@
     android-tools
     scrcpy
   ];
-
-  nixpkgs.overlays = [
-    (final: prev: {
-      nix-index-unwrapped = prev.nix-index-unwrapped.overrideAttrs (prev': {
-        patches = (prev'.patches or [ ]) ++ [
-          (prev.fetchpatch {
-            url = "https://github.com/NixOS/nix-index/pull/333.patch";
-            hash = "sha256-IduMirPAmFfs76YAvp4Nv/W/AS5zJ7zn9lh43F+H2tE=";
-          })
-        ];
-      });
-    })
-  ];
 }
