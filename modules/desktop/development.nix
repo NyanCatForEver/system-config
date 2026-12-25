@@ -85,5 +85,6 @@
     apitrace
 
     antigravity-cli
+    mistral-vibe
   ];
 }
