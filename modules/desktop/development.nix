@@ -1,5 +1,16 @@
 { pkgs, lib, ... }:
 
+let
+  intellij-idea-wrapped = pkgs.symlinkJoin {
+    name = "intellij-idea-wrapped";
+    paths = [ pkgs.intellij-idea ];
+    nativeBuildInputs = [ pkgs.makeWrapper ];
+    postBuild = ''
+      wrapProgram $out/bin/intellij-idea \
+        --prefix XDG_DATA_DIRS : ${pkgs.glib.getSchemaDataDirPath pkgs.gsettings-desktop-schemas}
+    '';
+  };
+in
 {
   programs.direnv.enable = true;
   programs.java = {
@@ -48,7 +59,7 @@
     jq
     difftastic
 
-    intellij-idea
+    intellij-idea-wrapped
     zed-editor
     vscode
     helix
