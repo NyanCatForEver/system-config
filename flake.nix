@@ -75,10 +75,7 @@
 
       desktopPatches = pkgs: [
         (pkgs.fetchpatch2 {
-          url = "https://github.com/NixOS/nixpkgs/pull/604193.patch";
-          hash = "sha256-8fpZLbOvamsqbBHNjyFhuOGKzfbJZQNVIsXVUXGilPY=";
-        })
-        (pkgs.fetchpatch2 {
+          name = "dux-*: 2.2.0 -> 2.2.1";
           url = "https://github.com/NixOS/nixpkgs/pull/604588.patch";
           hash = "sha256-eVwXdYeucFXa66HCIYawDiS71gV0bhzPeNcjQt3X2Pc=";
         })

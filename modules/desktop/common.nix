@@ -84,9 +84,9 @@
     qview
     haruna
     pavucontrol
-    mission-center
+    #mission-center (broken)
     gnome-font-viewer
-    apostrophe
+    #apostrophe (broken)
     libreoffice-qt
 
     kdiskmark
@@ -109,4 +109,6 @@
     android-tools
     scrcpy
   ];
+
+  documentation.doc.enable = false; # (broken)
 }
