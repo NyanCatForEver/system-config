@@ -79,6 +79,11 @@
           url = "https://github.com/NixOS/nixpkgs/pull/604588.patch";
           hash = "sha256-eVwXdYeucFXa66HCIYawDiS71gV0bhzPeNcjQt3X2Pc=";
         })
+        (pkgs.fetchpatch2 {
+          name = "intellij-idea: 2026.3.1 -> 2026.3.2";
+          url = "https://github.com/NixOS/nixpkgs/commit/3e46c99cd4b08868d30d00a9cc312c835651d785.patch";
+          hash = "sha256-fT0rQJuUlSnZ2tKmq2o2PaXv8wiy9URdazpSnxCndGU=";
+        })
       ];
 
       systems = {
