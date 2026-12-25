@@ -52,6 +52,7 @@
     enable = true;
     config = {
       init.defaultBranch = "main";
+      core.autocrlf = "input";
       user = {
         name = "Nyan";
         email = "graphical.target@gmail.com";
