@@ -15,6 +15,7 @@ in
   programs.direnv.enable = true;
   programs.java = {
     enable = true;
+    binfmt = true;
     package = pkgs.jdk25;
   };
   programs.renderdoc.enable = true;
