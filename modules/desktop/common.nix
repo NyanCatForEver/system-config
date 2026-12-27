@@ -84,10 +84,10 @@
     qview
     haruna
     pavucontrol
-    #mission-center (broken)
+    mission-center
     gnome-font-viewer
     #apostrophe (broken)
-    libreoffice-qt
+    #libreoffice-qt (broken)
 
     kdiskmark
 
