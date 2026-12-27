@@ -31,5 +31,5 @@
     };
   };
 
-  boot.plymouth.font = "${pkgs.googlesans-flex}/share/fonts/googlesans-flex/GoogleSansFlex[ROND,opsz,slnt,wdth,wght].ttf";
+  boot.plymouth.font = "${pkgs.googlesans-flex}/share/fonts/googlesans-flex/GoogleSansFlex[ROND,SPAC,opsz,slnt,wdth,wght].ttf";
 }
