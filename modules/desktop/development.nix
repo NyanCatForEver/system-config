@@ -42,8 +42,6 @@ in
           wrapProgram $out/lib/ghidra/support/pyghidraRun \
             --set _JAVA_OPTIONS ${lib.escapeShellArg (lib.concatStringsSep " " jvmArgs)}
         '';
-
-        passthru = pkgs.niri.passthru;
       };
     };
 
