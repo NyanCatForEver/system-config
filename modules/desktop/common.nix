@@ -107,6 +107,7 @@
           --add-flags "--password-store=gnome-libsecret"
       '';
     })
+    notesnook
     qbittorrent
     remmina
 

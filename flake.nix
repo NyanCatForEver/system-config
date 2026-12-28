@@ -84,6 +84,11 @@
           url = "https://github.com/NixOS/nixpkgs/commit/3e46c99cd4b08868d30d00a9cc312c835651d785.patch";
           hash = "sha256-fT0rQJuUlSnZ2tKmq2o2PaXv8wiy9URdazpSnxCndGU=";
         })
+        (pkgs.fetchpatch2 {
+          name = "notesnook: 3.4.7 -> 3.4.15";
+          url = "https://github.com/NixOS/nixpkgs/pull/608457.patch";
+          hash = "sha256-GMsH59y/I6X3RLYNcF/gw0VWMHW2cb1HYtZL8QG62W8=";
+        })
       ];
 
       systems = {
