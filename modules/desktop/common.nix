@@ -98,6 +98,15 @@
     })
     bitwarden-desktop
     vesktop
+    (pkgs.symlinkJoin {
+      name = "signal-desktop-wrapped";
+      paths = [ pkgs.signal-desktop ];
+      nativeBuildInputs = [ pkgs.makeWrapper ];
+      postBuild = ''
+        wrapProgram $out/bin/signal-desktop \
+          --add-flags "--password-store=gnome-libsecret"
+      '';
+    })
     qbittorrent
     remmina
 
