@@ -87,7 +87,7 @@
     mission-center
     gnome-font-viewer
     #apostrophe (broken)
-    #libreoffice-qt (broken)
+    libreoffice-qt
 
     kdiskmark
 
@@ -119,6 +119,4 @@
     android-tools
     scrcpy
   ];
-
-  documentation.doc.enable = false; # (broken)
 }
