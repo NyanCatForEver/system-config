@@ -64,7 +64,6 @@ in
   };
 
   xdg.portal.config.niri = lib.mkForce {
-    "org.freedesktop.impl.portal.Secret" = [ "oo7-portal" ];
     "org.freedesktop.impl.portal.FileChooser" = [ "kde" ];
   };
 

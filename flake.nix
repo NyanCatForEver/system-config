@@ -89,6 +89,11 @@
           url = "https://github.com/NixOS/nixpkgs/pull/608457.patch";
           hash = "sha256-GMsH59y/I6X3RLYNcF/gw0VWMHW2cb1HYtZL8QG62W8=";
         })
+        (pkgs.fetchpatch2 {
+          name = "niri: 26.04 -> 26.12";
+          url = "https://github.com/NixOS/nixpkgs/pull/608936.patch";
+          hash = "sha256-/Gq++0dIM90ApNHlZ7LVkL4foDorGpqypR8zYhvb3TU=";
+        })
       ];
 
       systems = {
