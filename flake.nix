@@ -95,9 +95,9 @@
             hash = "sha256-eVwXdYeucFXa66HCIYawDiS71gV0bhzPeNcjQt3X2Pc=";
           })
           (pkgs.fetchpatch2 {
-            name = "intellij-idea: 2026.3.1 -> 2026.3.2";
-            url = "https://github.com/NixOS/nixpkgs/commit/3e46c99cd4b08868d30d00a9cc312c835651d785.patch";
-            hash = "sha256-fT0rQJuUlSnZ2tKmq2o2PaXv8wiy9URdazpSnxCndGU=";
+            name = "datagrip,intellij-idea,pycharm: 2026.3.* -> 2026.3.2";
+            url = "https://github.com/NixOS/nixpkgs/pull/606647.patch";
+            hash = "sha256-2DEUM+8bOVZxw9gpTw7vZJuWQhiP6d7Un7tXH+0T4eI=";
           })
           (pkgs.fetchpatch2 {
             name = "notesnook: 3.4.7 -> 3.4.15";
@@ -107,7 +107,7 @@
           (pkgs.fetchpatch2 {
             name = "niri: 26.04 -> 26.12";
             url = "https://github.com/NixOS/nixpkgs/pull/608936.patch";
-            hash = "sha256-/Gq++0dIM90ApNHlZ7LVkL4foDorGpqypR8zYhvb3TU=";
+            hash = "sha256-0YG9P2hv7sgqY1+y8wTB2lHm1ZxsAmXaQmFCFN9MzS8=";
           })
         ];
       });
