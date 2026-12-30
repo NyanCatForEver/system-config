@@ -76,7 +76,7 @@ in
     ty
 
     nixfmt
-    nixd
+    nib
 
     visualvm
     keystore-explorer

@@ -25,6 +25,10 @@
       url = "github:amaanq/helium-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    unstable-nib = {
+      url = "github:manic-systems/nib";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
   };
 
   outputs =
@@ -81,6 +85,7 @@
           (overlay (system: {
             agenix = inputs.unstable-agenix.packages.${system}.default;
             helium = inputs.unstable-helium.packages.${system}.default;
+            nib = inputs.unstable-nib.packages.${system}.default;
           }))
         ];
         patches = pkgs: [
