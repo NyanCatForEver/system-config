@@ -86,6 +86,7 @@
     nvd
 
     gh
+    dix
     git-credential-manager
     agenix
   ];
