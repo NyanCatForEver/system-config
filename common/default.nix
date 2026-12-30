@@ -24,6 +24,9 @@
       "fednyan-1:bCiSYyO2TilONdBbhw+ReVT7chkCy/Rkan4hxR6jvA0="
     ];
   };
+  nix.gc.automatic = true;
+  nix.optimise.automatic = true;
+
   nixpkgs.config.allowUnfree = true;
 
   hardware.enableRedistributableFirmware = true;
