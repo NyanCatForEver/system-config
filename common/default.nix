@@ -44,8 +44,9 @@
     ];
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE5fOUA77PVAN7hUbaEsj2ihf8hXXoINJu78gJ3pkr7f nyan@nyarch-2025-06-19"
-      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG7MyxmY3jX3tSohvBKSm8Pvz2BO6txw+SLmxGLH1zo6 u0_a440@localhost"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG7MyxmY3jX3tSohvBKSm8Pvz2BO6txw+SLmxGLH1zo6 u0_a440@localhost" # nyanplus
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICu8qjIXVv1nFoceKQ4+EcSQUOct6/DlLfrKVXd8s7jo nyan@fedpad"
+      "ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBI2Brcm009YmZLx9ygqjdFsbuldyITfYicMp7SRUfCChxFBWlakIj2OZr+SSIf+IVYIUEFTBEI5vH9MSg8QefJe9VgPwVb3fFQOS9Vaftwnb8xLVWkjbU877rQDnm+Dazg== u0_a373@localhost" # nyantab
     ];
     shell = pkgs.fish;
   };
