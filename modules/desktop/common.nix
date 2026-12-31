@@ -72,6 +72,8 @@
     "vicinae.service"
   ];
 
+  environment.localBinInPath = true;
+
   environment.systemPackages = with pkgs; [
     ghostty
     kitty # kitten
