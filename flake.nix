@@ -90,11 +90,6 @@
         ];
         patches = pkgs: [
           (pkgs.fetchpatch2 {
-            name = "dux-*: 2.2.0 -> 2.2.1";
-            url = "https://github.com/NixOS/nixpkgs/pull/604588.patch";
-            hash = "sha256-eVwXdYeucFXa66HCIYawDiS71gV0bhzPeNcjQt3X2Pc=";
-          })
-          (pkgs.fetchpatch2 {
             name = "notesnook: 3.4.7 -> 3.4.15";
             url = "https://github.com/NixOS/nixpkgs/pull/608457.patch";
             hash = "sha256-GMsH59y/I6X3RLYNcF/gw0VWMHW2cb1HYtZL8QG62W8=";
