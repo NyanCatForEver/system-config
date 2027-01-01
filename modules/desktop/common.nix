@@ -88,7 +88,6 @@
     pavucontrol
     mission-center
     gnome-font-viewer
-    #apostrophe (broken)
     libreoffice-qt
 
     kdiskmark
